@@ -1,0 +1,54 @@
+name: Monthly Industrial Early Warning Update
+
+on:
+  schedule:
+    # 2. dnia miesiaca (po publikacji BCS i PPI) oraz 17. dnia miesiaca (po publikacji IPI)
+    - cron: "0 8 2,17 * *"
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+jobs:
+  update-forecasts:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+
+      - name: Set up Python 3.12
+        uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+
+      - name: Install Python dependencies
+        run: |
+          python -m pip install --upgrade pip
+          pip install pandas numpy matplotlib openpyxl
+
+      - name: Download latest Eurostat and DG ECFIN datasets
+        run: python scripts/audit_data_availability.py --download
+
+      - name: Build updated panels and live inputs
+        run: python scripts/build_dataset.py
+
+      - name: Refresh EDA summaries and charts
+        run: python scripts/run_eda.py
+
+      - name: Retrain calibrated models and score latest month
+        run: python scripts/train_and_evaluate.py
+
+      - name: Rebuild interactive HTML dashboard and GitHub Pages index
+        run: python scripts/build_dashboard_html.py
+
+      - name: Commit updated reports and dashboard
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add reports/ docs/index.html
+          if git diff --staged --quiet; then
+            echo "No changes to commit."
+          else
+            git commit -m "data: monthly refresh of industrial early warning forecasts"
+            git push
+          fi

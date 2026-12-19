@@ -1,0 +1,28 @@
+﻿rank,country,iso2_code,country_name_pl,country_name_en,ipi_completeness_pct,ipi_active_sectors,ipi_confidential_sectors,ipi_latest_month,ipi_section_c_completeness_pct,ppi_completeness_pct,ppi_active_sectors,ppi_latest_month,ppi_section_c_completeness_pct,ici_sectoral_completeness_pct,ici_sectoral_active_sectors,ici_sectoral_latest_month,ici_country_completeness_pct,ici_country_latest_month,model_a_usable_obs,model_a_completeness_pct,model_b_sectoral_usable_obs,common_sample_completeness_pct,common_sample_active_sectors,model_b_country_bcs_usable_obs,reporting_status_note
+1,RO,RO,Rumunia,Romania,100.0,24,0,2026-10,100.0,99.51,24,2026-10,99.51,100.0,24,2026-11,100.0,2026-11,4848,100.0,4848,100.0,24,4848,Pełne/częściowe raportowanie 2-cyfr.
+2,EL,GR,Grecja,Greece,100.0,24,0,2026-10,100.0,99.51,24,2026-10,99.51,98.19,24,2026-11,100.0,2026-11,4848,100.0,4763,98.25,24,4848,Pełne/częściowe raportowanie 2-cyfr.
+3,PL,PL,Polska,Poland,97.94,24,2,2026-10,100.0,99.51,24,2026-10,99.51,99.75,24,2026-11,100.0,2026-11,4748,97.94,4733,97.63,24,4748,Pełne/częściowe raportowanie 2-cyfr.
+4,BG,BG,Bułgaria,Bulgaria,96.68,24,1,2026-10,100.0,95.36,23,2026-10,99.51,100.0,24,2026-11,100.0,2026-11,4646,95.83,4646,95.83,23,4646,Pełne/częściowe raportowanie 2-cyfr.
+5,FR,FR,Francja,France,95.83,23,0,2026-10,100.0,95.36,23,2026-10,99.51,95.83,23,2026-11,100.0,2026-11,4646,95.83,4646,95.83,23,4646,Pełne/częściowe raportowanie 2-cyfr.
+6,ES,ES,Hiszpania,Spain,95.83,23,1,2026-10,100.0,98.77,24,2026-10,99.51,100.0,24,2026-11,100.0,2026-11,4646,95.83,4597,94.82,23,4597,Pełne/częściowe raportowanie 2-cyfr.
+7,IT,IT,Włochy,Italy,95.83,23,1,2026-10,100.0,96.31,24,2026-10,99.51,98.67,24,2026-11,99.51,2026-11,4646,95.83,4563,94.12,23,4563,Pełne/częściowe raportowanie 2-cyfr.
+8,CZ,CZ,Czechy,Czechia,92.99,23,2,2026-10,100.0,97.87,24,2026-10,99.51,95.83,23,2026-11,100.0,2026-11,4508,92.99,4508,92.99,23,4508,Pełne/częściowe raportowanie 2-cyfr.
+9,DE,DE,Niemcy,Germany,100.0,24,0,2026-10,100.0,99.51,24,2026-10,99.51,92.32,24,2026-11,100.0,2026-11,4848,100.0,4472,92.24,24,4835,Pełne/częściowe raportowanie 2-cyfr.
+10,HU,HU,Węgry,Hungary,99.5,24,0,2026-09,99.5,98.81,24,2026-10,99.51,91.67,22,2026-11,100.0,2026-11,4824,99.5,4422,91.21,22,4780,Pełne/częściowe raportowanie 2-cyfr.
+11,NL,NL,Holandia,Netherlands,98.49,24,6,2026-10,100.0,93.33,24,2026-10,99.51,97.87,24,2026-11,100.0,2026-11,4704,97.03,4342,89.56,24,4375,Pełne/częściowe raportowanie 2-cyfr.
+12,BE,BE,Belgia,Belgium,100.0,24,0,2026-10,100.0,91.5,24,2026-10,99.51,95.26,23,2026-11,100.0,2026-11,4848,100.0,4337,89.46,23,4421,Pełne/częściowe raportowanie 2-cyfr.
+13,AT,AT,Austria,Austria,97.28,24,1,2026-10,100.0,91.22,22,2026-10,99.51,85.8,22,2026-11,100.0,2026-11,4703,97.01,4160,85.81,22,4444,Pełne/częściowe raportowanie 2-cyfr.
+14,DK,DK,Dania,Denmark,91.67,22,1,2026-10,100.0,84.34,21,2026-11,100.0,96.7,24,2026-11,100.0,2026-11,4444,91.67,4092,84.41,21,4092,Pełne/częściowe raportowanie 2-cyfr.
+15,LT,LT,Litwa,Lithuania,100.0,24,0,2026-10,100.0,91.67,22,2026-11,100.0,91.67,22,2026-11,100.0,2026-11,4848,100.0,4040,83.33,20,4444,Pełne/częściowe raportowanie 2-cyfr.
+16,PT,PT,Portugalia,Portugal,91.4,22,2,2026-10,100.0,82.76,20,2026-10,99.51,100.0,24,2026-11,100.0,2026-11,4406,90.88,3800,78.38,19,3800,Pełne/częściowe raportowanie 2-cyfr.
+17,SE,SE,Szwecja,Sweden,67.24,18,10,2026-09,99.5,87.07,23,2026-10,99.51,99.69,24,2026-11,100.0,2026-11,3260,67.24,3162,65.22,17,3162,Pełne/częściowe raportowanie 2-cyfr.
+18,FI,FI,Finlandia,Finland,62.5,15,8,2026-10,100.0,90.03,22,2026-10,99.51,78.53,21,2026-11,100.0,2026-11,3030,62.5,2709,55.88,15,2985,Pełne/częściowe raportowanie 2-cyfr.
+19,IE,IE,Irlandia,Ireland,22.07,6,19,2026-10,70.3,74.47,21,2026-10,99.51,36.49,22,2023-01,100.0,2026-11,1070,22.07,400,8.25,5,1070,Wysoka poufność @C w IPI (tylko 6/24 działów)
+20,LV,LV,Łotwa,Latvia,84.63,22,4,2026-10,100.0,0.0,0,,99.51,93.88,23,2026-11,100.0,2026-11,4054,83.62,0,0.0,0,0,Brak działów 2-cyfr. PPI (EBS)
+21,HR,HR,Chorwacja,Croatia,0.0,0,0,,99.5,100.0,24,2026-11,100.0,93.97,23,2026-11,100.0,2026-11,0,0.0,0,0.0,0,0,Wyłączenie małych państw EBS (brak działów 2-cyfr. IPI)
+22,SI,SI,Słowenia,Slovenia,0.0,0,0,,100.0,90.97,22,2026-10,99.51,87.5,21,2026-11,100.0,2026-11,0,0.0,0,0.0,0,0,Wyłączenie małych państw EBS (brak działów 2-cyfr. IPI)
+23,CY,CY,Cypr,Cyprus,0.0,0,0,,100.0,0.0,0,,99.51,72.8,21,2026-11,100.0,2026-11,0,0.0,0,0.0,0,0,Wyłączenie małych państw EBS (brak działów 2-cyfr. IPI)
+24,EE,EE,Estonia,Estonia,0.0,0,0,,100.0,0.0,0,,99.51,67.55,17,2026-11,100.0,2026-11,0,0.0,0,0.0,0,0,Wyłączenie małych państw EBS (brak działów 2-cyfr. IPI)
+25,LU,LU,Luksemburg,Luxembourg,0.0,0,0,,100.0,0.0,0,,99.51,74.63,19,2026-11,100.0,2026-11,0,0.0,0,0.0,0,0,Wyłączenie małych państw EBS (brak działów 2-cyfr. IPI)
+26,MT,MT,Malta,Malta,0.0,0,0,,100.0,0.0,0,,99.51,73.36,21,2026-04,96.55,2026-04,0,0.0,0,0.0,0,0,Wyłączenie małych państw EBS (brak działów 2-cyfr. IPI)
+27,SK,SK,Słowacja,Slovakia,0.0,0,0,,100.0,0.0,0,,99.51,92.98,23,2026-11,100.0,2026-11,0,0.0,0,0.0,0,0,Wyłączenie małych państw EBS (brak działów 2-cyfr. IPI)

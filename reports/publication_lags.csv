@@ -1,0 +1,115 @@
+﻿dataset,indicator,scope,audit_reference_date,last_dataset_update,latest_available_month,empirical_lag_days_from_month_end,legal_transmission_deadline,typical_publication_lag,operational_implication
+sts_inpr_m,IPI (Industrial Production Index),EU_SUMMARY,2026-12-16,2026-12-16T11:00:00+0100,2026-10,46,1 miesiąc + 10 dni kalendarzowych (EBS); agregaty UE ~T+45 dni,T+40 do T+45 dni,Dostępny ok. 15. dnia miesiąca t+2
+sts_inpp_m,PPI Total (Producer Price Index),EU_SUMMARY,2026-12-16,2026-12-16T11:00:00+0100,2026-11,16,"1 miesiąc (T+30 dni, EBS); agregaty UE ~T+33–35 dni",T+30 do T+35 dni,"Większość państw t-1 w połowie miesiąca t+1; część (DK, HR, LT) już t"
+sts_inppd_m,PPI Domestic Market,EU_SUMMARY,2026-12-16,2026-12-16T11:00:00+0100,2026-11,16,"1 miesiąc (T+30 dni, EBS)",T+30 do T+35 dni,Analogicznie do sts_inpp_m
+sts_inppnd_m,PPI Non-Domestic Market,EU_SUMMARY,2026-12-16,2026-12-16T11:00:00+0100,2026-11,16,"1 miesiąc (T+30 dni, EBS)",T+30 do T+35 dni,Analogicznie do sts_inpp_m
+ei_bsin_m_r2,"BCS Krajowy (ICI, ProdExp, OrderBooks)",EU_SUMMARY,2026-12-16,2026-11-27T11:00:00+0100,2026-11,16,2 dni robocze przed końcem miesiąca referencyjnego (DG ECFIN),T-2 dni (ok. 0 dni),Najwcześniejszy wskaźnik — znany przed końcem miesiąca t
+ecfin_subsectors_sa,"BCS Podsektorowy NACE C10-C33 (COF, Q5, Q2)",EU_SUMMARY,2026-12-16,2026-11-27 (wydanie 2026-11),2026-11,16,2 dni robocze przed końcem miesiąca referencyjnego (DG ECFIN),T-2 dni (ok. 0 dni),Publikowany równolegle z komunikatem prasowym BCS
+sts_inpr_m,IPI_2digit_I21,AT,2026-12-16,2026-12-16T11:00:00+0100,2026-10,46,EBS / DG ECFIN,,Na bieżąco
+sts_inpp_m,PPI_2digit_I21,AT,2026-12-16,2026-12-16T11:00:00+0100,2026-10,46,EBS / DG ECFIN,,Na bieżąco
+ecfin_subsectors_sa,ICI_sectoral_SA,AT,2026-12-16,2026-11-27,2026-11,16,EBS / DG ECFIN,,Na bieżąco
+ei_bsin_m_r2,ICI_country_SA,AT,2026-12-16,2026-11-27T11:00:00+0100,2026-11,16,EBS / DG ECFIN,,Na bieżąco
+sts_inpr_m,IPI_2digit_I21,BE,2026-12-16,2026-12-16T11:00:00+0100,2026-10,46,EBS / DG ECFIN,,Na bieżąco
+sts_inpp_m,PPI_2digit_I21,BE,2026-12-16,2026-12-16T11:00:00+0100,2026-10,46,EBS / DG ECFIN,,Na bieżąco
+ecfin_subsectors_sa,ICI_sectoral_SA,BE,2026-12-16,2026-11-27,2026-11,16,EBS / DG ECFIN,,Na bieżąco
+ei_bsin_m_r2,ICI_country_SA,BE,2026-12-16,2026-11-27T11:00:00+0100,2026-11,16,EBS / DG ECFIN,,Na bieżąco
+sts_inpr_m,IPI_2digit_I21,BG,2026-12-16,2026-12-16T11:00:00+0100,2026-10,46,EBS / DG ECFIN,,Na bieżąco
+sts_inpp_m,PPI_2digit_I21,BG,2026-12-16,2026-12-16T11:00:00+0100,2026-10,46,EBS / DG ECFIN,,Na bieżąco
+ecfin_subsectors_sa,ICI_sectoral_SA,BG,2026-12-16,2026-11-27,2026-11,16,EBS / DG ECFIN,,Na bieżąco
+ei_bsin_m_r2,ICI_country_SA,BG,2026-12-16,2026-11-27T11:00:00+0100,2026-11,16,EBS / DG ECFIN,,Na bieżąco
+sts_inpr_m,IPI_2digit_I21,CY,2026-12-16,2026-12-16T11:00:00+0100,BRAK,,EBS / DG ECFIN,,Wyłączenie małych państw EBS (brak działów 2-cyfr. IPI)
+sts_inpp_m,PPI_2digit_I21,CY,2026-12-16,2026-12-16T11:00:00+0100,BRAK,,EBS / DG ECFIN,,Wyłączenie małych państw EBS (brak działów 2-cyfr. IPI)
+ecfin_subsectors_sa,ICI_sectoral_SA,CY,2026-12-16,2026-11-27,2026-11,16,EBS / DG ECFIN,,Na bieżąco
+ei_bsin_m_r2,ICI_country_SA,CY,2026-12-16,2026-11-27T11:00:00+0100,2026-11,16,EBS / DG ECFIN,,Na bieżąco
+sts_inpr_m,IPI_2digit_I21,CZ,2026-12-16,2026-12-16T11:00:00+0100,2026-10,46,EBS / DG ECFIN,,Na bieżąco
+sts_inpp_m,PPI_2digit_I21,CZ,2026-12-16,2026-12-16T11:00:00+0100,2026-10,46,EBS / DG ECFIN,,Na bieżąco
+ecfin_subsectors_sa,ICI_sectoral_SA,CZ,2026-12-16,2026-11-27,2026-11,16,EBS / DG ECFIN,,Na bieżąco
+ei_bsin_m_r2,ICI_country_SA,CZ,2026-12-16,2026-11-27T11:00:00+0100,2026-11,16,EBS / DG ECFIN,,Na bieżąco
+sts_inpr_m,IPI_2digit_I21,DE,2026-12-16,2026-12-16T11:00:00+0100,2026-10,46,EBS / DG ECFIN,,Na bieżąco
+sts_inpp_m,PPI_2digit_I21,DE,2026-12-16,2026-12-16T11:00:00+0100,2026-10,46,EBS / DG ECFIN,,Na bieżąco
+ecfin_subsectors_sa,ICI_sectoral_SA,DE,2026-12-16,2026-11-27,2026-11,16,EBS / DG ECFIN,,Na bieżąco
+ei_bsin_m_r2,ICI_country_SA,DE,2026-12-16,2026-11-27T11:00:00+0100,2026-11,16,EBS / DG ECFIN,,Na bieżąco
+sts_inpr_m,IPI_2digit_I21,DK,2026-12-16,2026-12-16T11:00:00+0100,2026-10,46,EBS / DG ECFIN,,Na bieżąco
+sts_inpp_m,PPI_2digit_I21,DK,2026-12-16,2026-12-16T11:00:00+0100,2026-11,16,EBS / DG ECFIN,,Na bieżąco
+ecfin_subsectors_sa,ICI_sectoral_SA,DK,2026-12-16,2026-11-27,2026-11,16,EBS / DG ECFIN,,Na bieżąco
+ei_bsin_m_r2,ICI_country_SA,DK,2026-12-16,2026-11-27T11:00:00+0100,2026-11,16,EBS / DG ECFIN,,Na bieżąco
+sts_inpr_m,IPI_2digit_I21,EE,2026-12-16,2026-12-16T11:00:00+0100,BRAK,,EBS / DG ECFIN,,Wyłączenie małych państw EBS (brak działów 2-cyfr. IPI)
+sts_inpp_m,PPI_2digit_I21,EE,2026-12-16,2026-12-16T11:00:00+0100,BRAK,,EBS / DG ECFIN,,Wyłączenie małych państw EBS (brak działów 2-cyfr. IPI)
+ecfin_subsectors_sa,ICI_sectoral_SA,EE,2026-12-16,2026-11-27,2026-11,16,EBS / DG ECFIN,,Na bieżąco
+ei_bsin_m_r2,ICI_country_SA,EE,2026-12-16,2026-11-27T11:00:00+0100,2026-11,16,EBS / DG ECFIN,,Na bieżąco
+sts_inpr_m,IPI_2digit_I21,EL,2026-12-16,2026-12-16T11:00:00+0100,2026-10,46,EBS / DG ECFIN,,Na bieżąco
+sts_inpp_m,PPI_2digit_I21,EL,2026-12-16,2026-12-16T11:00:00+0100,2026-10,46,EBS / DG ECFIN,,Na bieżąco
+ecfin_subsectors_sa,ICI_sectoral_SA,EL,2026-12-16,2026-11-27,2026-11,16,EBS / DG ECFIN,,Na bieżąco
+ei_bsin_m_r2,ICI_country_SA,EL,2026-12-16,2026-11-27T11:00:00+0100,2026-11,16,EBS / DG ECFIN,,Na bieżąco
+sts_inpr_m,IPI_2digit_I21,ES,2026-12-16,2026-12-16T11:00:00+0100,2026-10,46,EBS / DG ECFIN,,Na bieżąco
+sts_inpp_m,PPI_2digit_I21,ES,2026-12-16,2026-12-16T11:00:00+0100,2026-10,46,EBS / DG ECFIN,,Na bieżąco
+ecfin_subsectors_sa,ICI_sectoral_SA,ES,2026-12-16,2026-11-27,2026-11,16,EBS / DG ECFIN,,Na bieżąco
+ei_bsin_m_r2,ICI_country_SA,ES,2026-12-16,2026-11-27T11:00:00+0100,2026-11,16,EBS / DG ECFIN,,Na bieżąco
+sts_inpr_m,IPI_2digit_I21,FI,2026-12-16,2026-12-16T11:00:00+0100,2026-10,46,EBS / DG ECFIN,,Na bieżąco
+sts_inpp_m,PPI_2digit_I21,FI,2026-12-16,2026-12-16T11:00:00+0100,2026-10,46,EBS / DG ECFIN,,Na bieżąco
+ecfin_subsectors_sa,ICI_sectoral_SA,FI,2026-12-16,2026-11-27,2026-11,16,EBS / DG ECFIN,,Na bieżąco
+ei_bsin_m_r2,ICI_country_SA,FI,2026-12-16,2026-11-27T11:00:00+0100,2026-11,16,EBS / DG ECFIN,,Na bieżąco
+sts_inpr_m,IPI_2digit_I21,FR,2026-12-16,2026-12-16T11:00:00+0100,2026-10,46,EBS / DG ECFIN,,Na bieżąco
+sts_inpp_m,PPI_2digit_I21,FR,2026-12-16,2026-12-16T11:00:00+0100,2026-10,46,EBS / DG ECFIN,,Na bieżąco
+ecfin_subsectors_sa,ICI_sectoral_SA,FR,2026-12-16,2026-11-27,2026-11,16,EBS / DG ECFIN,,Na bieżąco
+ei_bsin_m_r2,ICI_country_SA,FR,2026-12-16,2026-11-27T11:00:00+0100,2026-11,16,EBS / DG ECFIN,,Na bieżąco
+sts_inpr_m,IPI_2digit_I21,HR,2026-12-16,2026-12-16T11:00:00+0100,BRAK,,EBS / DG ECFIN,,Wyłączenie małych państw EBS (brak działów 2-cyfr. IPI)
+sts_inpp_m,PPI_2digit_I21,HR,2026-12-16,2026-12-16T11:00:00+0100,2026-11,16,EBS / DG ECFIN,,Na bieżąco
+ecfin_subsectors_sa,ICI_sectoral_SA,HR,2026-12-16,2026-11-27,2026-11,16,EBS / DG ECFIN,,Na bieżąco
+ei_bsin_m_r2,ICI_country_SA,HR,2026-12-16,2026-11-27T11:00:00+0100,2026-11,16,EBS / DG ECFIN,,Na bieżąco
+sts_inpr_m,IPI_2digit_I21,HU,2026-12-16,2026-12-16T11:00:00+0100,2026-09,77,EBS / DG ECFIN,,Opóźnienie o 1 mies. wzgl. liderów UE
+sts_inpp_m,PPI_2digit_I21,HU,2026-12-16,2026-12-16T11:00:00+0100,2026-10,46,EBS / DG ECFIN,,Na bieżąco
+ecfin_subsectors_sa,ICI_sectoral_SA,HU,2026-12-16,2026-11-27,2026-11,16,EBS / DG ECFIN,,Na bieżąco
+ei_bsin_m_r2,ICI_country_SA,HU,2026-12-16,2026-11-27T11:00:00+0100,2026-11,16,EBS / DG ECFIN,,Na bieżąco
+sts_inpr_m,IPI_2digit_I21,IE,2026-12-16,2026-12-16T11:00:00+0100,2026-10,46,EBS / DG ECFIN,,Na bieżąco
+sts_inpp_m,PPI_2digit_I21,IE,2026-12-16,2026-12-16T11:00:00+0100,2026-10,46,EBS / DG ECFIN,,Na bieżąco
+ecfin_subsectors_sa,ICI_sectoral_SA,IE,2026-12-16,2026-11-27,2023-01,1415,EBS / DG ECFIN,,Zawieszenie publikacji
+ei_bsin_m_r2,ICI_country_SA,IE,2026-12-16,2026-11-27T11:00:00+0100,2026-11,16,EBS / DG ECFIN,,Na bieżąco
+sts_inpr_m,IPI_2digit_I21,IT,2026-12-16,2026-12-16T11:00:00+0100,2026-10,46,EBS / DG ECFIN,,Na bieżąco
+sts_inpp_m,PPI_2digit_I21,IT,2026-12-16,2026-12-16T11:00:00+0100,2026-10,46,EBS / DG ECFIN,,Na bieżąco
+ecfin_subsectors_sa,ICI_sectoral_SA,IT,2026-12-16,2026-11-27,2026-11,16,EBS / DG ECFIN,,Na bieżąco
+ei_bsin_m_r2,ICI_country_SA,IT,2026-12-16,2026-11-27T11:00:00+0100,2026-11,16,EBS / DG ECFIN,,Na bieżąco
+sts_inpr_m,IPI_2digit_I21,LT,2026-12-16,2026-12-16T11:00:00+0100,2026-10,46,EBS / DG ECFIN,,Na bieżąco
+sts_inpp_m,PPI_2digit_I21,LT,2026-12-16,2026-12-16T11:00:00+0100,2026-11,16,EBS / DG ECFIN,,Na bieżąco
+ecfin_subsectors_sa,ICI_sectoral_SA,LT,2026-12-16,2026-11-27,2026-11,16,EBS / DG ECFIN,,Na bieżąco
+ei_bsin_m_r2,ICI_country_SA,LT,2026-12-16,2026-11-27T11:00:00+0100,2026-11,16,EBS / DG ECFIN,,Na bieżąco
+sts_inpr_m,IPI_2digit_I21,LU,2026-12-16,2026-12-16T11:00:00+0100,BRAK,,EBS / DG ECFIN,,Wyłączenie małych państw EBS (brak działów 2-cyfr. IPI)
+sts_inpp_m,PPI_2digit_I21,LU,2026-12-16,2026-12-16T11:00:00+0100,BRAK,,EBS / DG ECFIN,,Wyłączenie małych państw EBS (brak działów 2-cyfr. IPI)
+ecfin_subsectors_sa,ICI_sectoral_SA,LU,2026-12-16,2026-11-27,2026-11,16,EBS / DG ECFIN,,Na bieżąco
+ei_bsin_m_r2,ICI_country_SA,LU,2026-12-16,2026-11-27T11:00:00+0100,2026-11,16,EBS / DG ECFIN,,Na bieżąco
+sts_inpr_m,IPI_2digit_I21,LV,2026-12-16,2026-12-16T11:00:00+0100,2026-10,46,EBS / DG ECFIN,,Na bieżąco
+sts_inpp_m,PPI_2digit_I21,LV,2026-12-16,2026-12-16T11:00:00+0100,BRAK,,EBS / DG ECFIN,,Brak działów 2-cyfr. PPI (EBS)
+ecfin_subsectors_sa,ICI_sectoral_SA,LV,2026-12-16,2026-11-27,2026-11,16,EBS / DG ECFIN,,Na bieżąco
+ei_bsin_m_r2,ICI_country_SA,LV,2026-12-16,2026-11-27T11:00:00+0100,2026-11,16,EBS / DG ECFIN,,Na bieżąco
+sts_inpr_m,IPI_2digit_I21,MT,2026-12-16,2026-12-16T11:00:00+0100,BRAK,,EBS / DG ECFIN,,Wyłączenie małych państw EBS (brak działów 2-cyfr. IPI)
+sts_inpp_m,PPI_2digit_I21,MT,2026-12-16,2026-12-16T11:00:00+0100,BRAK,,EBS / DG ECFIN,,Wyłączenie małych państw EBS (brak działów 2-cyfr. IPI)
+ecfin_subsectors_sa,ICI_sectoral_SA,MT,2026-12-16,2026-11-27,2026-04,230,EBS / DG ECFIN,,Zawieszenie publikacji
+ei_bsin_m_r2,ICI_country_SA,MT,2026-12-16,2026-11-27T11:00:00+0100,2026-04,230,EBS / DG ECFIN,,Zawieszenie publikacji
+sts_inpr_m,IPI_2digit_I21,NL,2026-12-16,2026-12-16T11:00:00+0100,2026-10,46,EBS / DG ECFIN,,Na bieżąco
+sts_inpp_m,PPI_2digit_I21,NL,2026-12-16,2026-12-16T11:00:00+0100,2026-10,46,EBS / DG ECFIN,,Na bieżąco
+ecfin_subsectors_sa,ICI_sectoral_SA,NL,2026-12-16,2026-11-27,2026-11,16,EBS / DG ECFIN,,Na bieżąco
+ei_bsin_m_r2,ICI_country_SA,NL,2026-12-16,2026-11-27T11:00:00+0100,2026-11,16,EBS / DG ECFIN,,Na bieżąco
+sts_inpr_m,IPI_2digit_I21,PL,2026-12-16,2026-12-16T11:00:00+0100,2026-10,46,EBS / DG ECFIN,,Na bieżąco
+sts_inpp_m,PPI_2digit_I21,PL,2026-12-16,2026-12-16T11:00:00+0100,2026-10,46,EBS / DG ECFIN,,Na bieżąco
+ecfin_subsectors_sa,ICI_sectoral_SA,PL,2026-12-16,2026-11-27,2026-11,16,EBS / DG ECFIN,,Na bieżąco
+ei_bsin_m_r2,ICI_country_SA,PL,2026-12-16,2026-11-27T11:00:00+0100,2026-11,16,EBS / DG ECFIN,,Na bieżąco
+sts_inpr_m,IPI_2digit_I21,PT,2026-12-16,2026-12-16T11:00:00+0100,2026-10,46,EBS / DG ECFIN,,Na bieżąco
+sts_inpp_m,PPI_2digit_I21,PT,2026-12-16,2026-12-16T11:00:00+0100,2026-10,46,EBS / DG ECFIN,,Na bieżąco
+ecfin_subsectors_sa,ICI_sectoral_SA,PT,2026-12-16,2026-11-27,2026-11,16,EBS / DG ECFIN,,Na bieżąco
+ei_bsin_m_r2,ICI_country_SA,PT,2026-12-16,2026-11-27T11:00:00+0100,2026-11,16,EBS / DG ECFIN,,Na bieżąco
+sts_inpr_m,IPI_2digit_I21,RO,2026-12-16,2026-12-16T11:00:00+0100,2026-10,46,EBS / DG ECFIN,,Na bieżąco
+sts_inpp_m,PPI_2digit_I21,RO,2026-12-16,2026-12-16T11:00:00+0100,2026-10,46,EBS / DG ECFIN,,Na bieżąco
+ecfin_subsectors_sa,ICI_sectoral_SA,RO,2026-12-16,2026-11-27,2026-11,16,EBS / DG ECFIN,,Na bieżąco
+ei_bsin_m_r2,ICI_country_SA,RO,2026-12-16,2026-11-27T11:00:00+0100,2026-11,16,EBS / DG ECFIN,,Na bieżąco
+sts_inpr_m,IPI_2digit_I21,SE,2026-12-16,2026-12-16T11:00:00+0100,2026-09,77,EBS / DG ECFIN,,Opóźnienie o 1 mies. wzgl. liderów UE
+sts_inpp_m,PPI_2digit_I21,SE,2026-12-16,2026-12-16T11:00:00+0100,2026-10,46,EBS / DG ECFIN,,Na bieżąco
+ecfin_subsectors_sa,ICI_sectoral_SA,SE,2026-12-16,2026-11-27,2026-11,16,EBS / DG ECFIN,,Na bieżąco
+ei_bsin_m_r2,ICI_country_SA,SE,2026-12-16,2026-11-27T11:00:00+0100,2026-11,16,EBS / DG ECFIN,,Na bieżąco
+sts_inpr_m,IPI_2digit_I21,SI,2026-12-16,2026-12-16T11:00:00+0100,BRAK,,EBS / DG ECFIN,,Wyłączenie małych państw EBS (brak działów 2-cyfr. IPI)
+sts_inpp_m,PPI_2digit_I21,SI,2026-12-16,2026-12-16T11:00:00+0100,2026-10,46,EBS / DG ECFIN,,Na bieżąco
+ecfin_subsectors_sa,ICI_sectoral_SA,SI,2026-12-16,2026-11-27,2026-11,16,EBS / DG ECFIN,,Na bieżąco
+ei_bsin_m_r2,ICI_country_SA,SI,2026-12-16,2026-11-27T11:00:00+0100,2026-11,16,EBS / DG ECFIN,,Na bieżąco
+sts_inpr_m,IPI_2digit_I21,SK,2026-12-16,2026-12-16T11:00:00+0100,BRAK,,EBS / DG ECFIN,,Wyłączenie małych państw EBS (brak działów 2-cyfr. IPI)
+sts_inpp_m,PPI_2digit_I21,SK,2026-12-16,2026-12-16T11:00:00+0100,BRAK,,EBS / DG ECFIN,,Wyłączenie małych państw EBS (brak działów 2-cyfr. IPI)
+ecfin_subsectors_sa,ICI_sectoral_SA,SK,2026-12-16,2026-11-27,2026-11,16,EBS / DG ECFIN,,Na bieżąco
+ei_bsin_m_r2,ICI_country_SA,SK,2026-12-16,2026-11-27T11:00:00+0100,2026-11,16,EBS / DG ECFIN,,Na bieżąco

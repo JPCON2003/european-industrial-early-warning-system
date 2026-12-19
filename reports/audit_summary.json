@@ -1,0 +1,300 @@
+{
+  "audit_run_utc": "2026-12-16T17:51:45.666102+00:00",
+  "audit_reference_date": "2026-12-16",
+  "latest_months": {
+    "ipi": "2026-10",
+    "ppi": "2026-11",
+    "bcs_country": "2026-11",
+    "bcs_sectoral": "2026-11"
+  },
+  "window_months_2010_2026": {
+    "ipi": 202,
+    "ppi": 203,
+    "bcs": 203
+  },
+  "matrix_mean_completeness_pct": {
+    "ipi_sca_i21": 66.29,
+    "ppi_total_i21": 72.51,
+    "ici_sectoral": 89.29,
+    "prod_exp_sectoral": 89.36,
+    "order_books_sectoral": 89.59,
+    "ici_country_ei_bsin": 99.85,
+    "model_a_nowcast": 66.14,
+    "model_b_sectoral_nowcast": 59.01,
+    "model_b_country_nowcast": 60.97,
+    "common_sample_nowcast": 59.01
+  },
+  "tier_distributions": {
+    "ipi": {
+      "100% (pełna)": 372,
+      ">0%-<80% (niewystarczająca)": 10,
+      "0% (brak danych)": 211,
+      "80%-<95% (częściowa)": 5,
+      "95%-<100% (bardzo dobra)": 50
+    },
+    "ppi": {
+      "95%-<100% (bardzo dobra)": 390,
+      "0% (brak danych)": 165,
+      ">0%-<80% (niewystarczająca)": 20,
+      "100% (pełna)": 65,
+      "80%-<95% (częściowa)": 8
+    },
+    "ici_sectoral": {
+      "100% (pełna)": 489,
+      "0% (brak danych)": 38,
+      "95%-<100% (bardzo dobra)": 57,
+      ">0%-<80% (niewystarczająca)": 55,
+      "80%-<95% (częściowa)": 9
+    },
+    "prod_exp_sectoral": {
+      "100% (pełna)": 490,
+      "0% (brak danych)": 38,
+      "95%-<100% (bardzo dobra)": 56,
+      ">0%-<80% (niewystarczająca)": 55,
+      "80%-<95% (częściowa)": 9
+    },
+    "order_books_sectoral": {
+      "100% (pełna)": 494,
+      "0% (brak danych)": 38,
+      "95%-<100% (bardzo dobra)": 56,
+      ">0%-<80% (niewystarczająca)": 52,
+      "80%-<95% (częściowa)": 8
+    },
+    "model_a": {
+      "100% (pełna)": 371,
+      ">0%-<80% (niewystarczająca)": 10,
+      "0% (brak danych)": 212,
+      "80%-<95% (częściowa)": 8,
+      "95%-<100% (bardzo dobra)": 47
+    },
+    "model_b_sectoral": {
+      "100% (pełna)": 288,
+      "0% (brak danych)": 249,
+      ">0%-<80% (niewystarczająca)": 29,
+      "80%-<95% (częściowa)": 10,
+      "95%-<100% (bardzo dobra)": 72
+    },
+    "common_sample": {
+      "100% (pełna)": 288,
+      "0% (brak danych)": 249,
+      ">0%-<80% (niewystarczająca)": 29,
+      "80%-<95% (częściowa)": 10,
+      "95%-<100% (bardzo dobra)": 72
+    }
+  },
+  "target_agreement_pct": {
+    "ca_vs_sca": 97.22,
+    "ca_vs_nsa": 89.89,
+    "ca_vs_eurostat_pch_sm": 99.9988
+  },
+  "class_distribution_2010_2026": {
+    "all_ipi_target": {
+      "y0": 48516,
+      "y1": 38134,
+      "y1_pct": 44.01
+    },
+    "common_sample": {
+      "y0": 43044,
+      "y1": 34196,
+      "y1_pct": 44.27
+    }
+  },
+  "waterfall_nowcast_2010_2026": {
+    "theoretical": 130896,
+    "has_raw_ipi": 86739,
+    "has_target": 86650,
+    "model_a": 86575,
+    "model_b_core_sec": 77287,
+    "model_b_full_sec": 77240,
+    "model_b_core_ctry": 79846,
+    "model_b_full_ctry": 79812
+  },
+  "waterfall_forecast_2010_2026": {
+    "theoretical": 130896,
+    "has_raw_ipi": 86739,
+    "has_target": 86650,
+    "model_a": 86557,
+    "model_b_core_sec": 77283,
+    "model_b_full_sec": 77236,
+    "model_b_core_ctry": 79835,
+    "model_b_full_ctry": 79801
+  },
+  "waterfall_nowcast_2005_2026": {
+    "theoretical": 169776,
+    "has_raw_ipi": 113727,
+    "has_target": 113590,
+    "model_a": 113511,
+    "model_b_core_sec": 99249,
+    "model_b_full_sec": 99128,
+    "model_b_core_ctry": 103617,
+    "model_b_full_ctry": 103582
+  },
+  "chronological_splits": {
+    "train_2005_2022": {
+      "nowcast_model_a": 93984,
+      "forecast_model_a": 93973,
+      "nowcast_model_b_core_sec": 81995,
+      "forecast_model_b_core_sec": 81876,
+      "nowcast_model_b_full_sec": 81884,
+      "forecast_model_b_full_sec": 81765,
+      "nowcast_model_b_full_ctry": 85627,
+      "forecast_model_b_full_ctry": 85562
+    },
+    "train_2010_2022": {
+      "nowcast_model_a": 67048,
+      "forecast_model_a": 67041,
+      "nowcast_model_b_core_sec": 60033,
+      "forecast_model_b_core_sec": 60027,
+      "nowcast_model_b_full_sec": 59996,
+      "forecast_model_b_full_sec": 59990,
+      "nowcast_model_b_full_ctry": 61857,
+      "forecast_model_b_full_ctry": 61855
+    },
+    "val_2023_2024": {
+      "nowcast_model_a": 10244,
+      "forecast_model_a": 10239,
+      "nowcast_model_b_core_sec": 9061,
+      "forecast_model_b_core_sec": 9065,
+      "nowcast_model_b_full_sec": 9053,
+      "forecast_model_b_full_sec": 9057,
+      "nowcast_model_b_full_ctry": 9413,
+      "forecast_model_b_full_ctry": 9411
+    },
+    "test_2025_2026": {
+      "nowcast_model_a": 9283,
+      "forecast_model_a": 9277,
+      "nowcast_model_b_core_sec": 8193,
+      "forecast_model_b_core_sec": 8191,
+      "nowcast_model_b_full_sec": 8191,
+      "forecast_model_b_full_sec": 8189,
+      "nowcast_model_b_full_ctry": 8542,
+      "forecast_model_b_full_ctry": 8535
+    }
+  },
+  "variant_2_high_comp_sectors": [
+    "C10",
+    "C11",
+    "C13",
+    "C14",
+    "C15",
+    "C16",
+    "C17",
+    "C18",
+    "C20",
+    "C21",
+    "C22",
+    "C23",
+    "C24",
+    "C25",
+    "C26",
+    "C27",
+    "C28",
+    "C29",
+    "C30",
+    "C31",
+    "C32",
+    "C33"
+  ],
+  "variant_3_pair_count": 370,
+  "variant_3_obs": 74368,
+  "flag_summary_2010_2026": {
+    "IPI_SCA_I21": {
+      "available_obs": 86774,
+      "missing_obs": 44122,
+      "confidential_obs": 9043,
+      "not_applicable_obs": 13,
+      "provisional_obs": 10615,
+      "estimated_obs": 0,
+      "definition_differs_obs": 0,
+      "break_obs": 0,
+      "low_reliability_obs": 0,
+      "trailing_unpublished_obs": 42,
+      "historical_missing_obs": 35024,
+      "duplicate_obs": 0
+    },
+    "IPI_CA_I21": {
+      "available_obs": 86739,
+      "missing_obs": 44157,
+      "confidential_obs": 9078,
+      "not_applicable_obs": 13,
+      "provisional_obs": 7735,
+      "estimated_obs": 0,
+      "definition_differs_obs": 0,
+      "break_obs": 0,
+      "low_reliability_obs": 0,
+      "trailing_unpublished_obs": 42,
+      "historical_missing_obs": 35024,
+      "duplicate_obs": 0
+    },
+    "PPI_TOTAL_NSA_I21": {
+      "available_obs": 95386,
+      "missing_obs": 36158,
+      "confidential_obs": 9385,
+      "not_applicable_obs": 8,
+      "provisional_obs": 2680,
+      "estimated_obs": 0,
+      "definition_differs_obs": 0,
+      "break_obs": 0,
+      "low_reliability_obs": 36,
+      "trailing_unpublished_obs": 462,
+      "historical_missing_obs": 26303,
+      "duplicate_obs": 0
+    },
+    "PPI_DOM_NSA_I21": {
+      "available_obs": 93838,
+      "missing_obs": 37706,
+      "confidential_obs": 10260,
+      "not_applicable_obs": 12,
+      "provisional_obs": 2672,
+      "estimated_obs": 0,
+      "definition_differs_obs": 0,
+      "break_obs": 0,
+      "low_reliability_obs": 36,
+      "trailing_unpublished_obs": 413,
+      "historical_missing_obs": 27021,
+      "duplicate_obs": 0
+    },
+    "PPI_NDOM_NSA_I21": {
+      "available_obs": 90777,
+      "missing_obs": 40767,
+      "confidential_obs": 11261,
+      "not_applicable_obs": 18,
+      "provisional_obs": 2667,
+      "estimated_obs": 0,
+      "definition_differs_obs": 0,
+      "break_obs": 0,
+      "low_reliability_obs": 72,
+      "trailing_unpublished_obs": 457,
+      "historical_missing_obs": 29031,
+      "duplicate_obs": 0
+    },
+    "ICI_COF_SA": {
+      "available_obs": 117461,
+      "missing_obs": 14083,
+      "confidential_obs": 0,
+      "not_applicable_obs": 0,
+      "provisional_obs": 0,
+      "estimated_obs": 0,
+      "definition_differs_obs": 0,
+      "break_obs": 0,
+      "low_reliability_obs": 0,
+      "trailing_unpublished_obs": 3149,
+      "historical_missing_obs": 10934,
+      "duplicate_obs": 0
+    },
+    "BS-ICI_SA": {
+      "available_obs": 5473,
+      "missing_obs": 8,
+      "confidential_obs": 0,
+      "not_applicable_obs": 0,
+      "provisional_obs": 0,
+      "estimated_obs": 0,
+      "definition_differs_obs": 0,
+      "break_obs": 0,
+      "low_reliability_obs": 0,
+      "trailing_unpublished_obs": 7,
+      "historical_missing_obs": 1,
+      "duplicate_obs": 0
+    }
+  }
+}

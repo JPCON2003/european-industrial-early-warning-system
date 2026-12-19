@@ -1,0 +1,16 @@
+# Raw & processed large datasets (fully reproducible via scripts/audit_data_availability.py & scripts/build_dataset.py)
+data/raw/
+data/processed/
+
+# Python artifacts
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+.pytest_cache/
+
+# OS / Editor
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/

@@ -1,0 +1,51 @@
+﻿horizon,model,variable,label_pl,vif_train,beta_std,se_std,z_stat,p_value,odds_ratio_1sd,or_1sd_ci95_lo,or_1sd_ci95_hi,beta_raw_unit,odds_ratio_1unit
+nowcast_h0,Model_A,intercept,Wyraz wolny (Intercept),,-1.0048,0.0662,-15.17,5.777e-52,0.3661,0.3215,0.4169,-1.00479,
+nowcast_h0,Model_A,ipi_carryover_pct,"Efekt bazy IPI (t-k vs t-12, %)",1.63,-5.397,0.05,-108.03,0.0,0.0045,0.0041,0.005,-0.28929,0.7488
+nowcast_h0,Model_A,ipi_trend_3m_6m_pct,"Trend IPI (3m vs 6m, %)",1.22,0.3266,0.0167,19.58,2.443e-85,1.3863,1.3417,1.4324,0.08438,1.088
+nowcast_h0,Model_A,ipi_mom,Dynamika IPI m/m (%),1.14,1.119,0.0213,52.51,0.0,3.0619,2.9367,3.1925,0.09982,1.105
+nowcast_h0,Model_A,ipi_yoy,Dynamika IPI r/r (%),1.61,0.3601,0.0314,11.47,1.8e-30,1.4335,1.348,1.5245,0.01804,1.0182
+nowcast_h0,Model_A,ipi_cv_6m_pct,Zmienność IPI 6m (CV %),1.04,-0.1115,0.0183,-6.08,1.214e-09,0.8945,0.8629,0.9272,-0.02133,0.9789
+nowcast_h0,Model_B_Core,intercept,Wyraz wolny (Intercept),,-0.9884,0.0667,-14.82,1.092e-49,0.3722,0.3266,0.4242,-0.98836,
+nowcast_h0,Model_B_Core,ipi_carryover_pct,"Efekt bazy IPI (t-k vs t-12, %)",1.64,-5.3253,0.05,-106.42,0.0,0.0049,0.0044,0.0054,-0.28545,0.7517
+nowcast_h0,Model_B_Core,ipi_trend_3m_6m_pct,"Trend IPI (3m vs 6m, %)",1.23,0.3405,0.0167,20.34,5.91e-92,1.4056,1.3602,1.4525,0.08795,1.0919
+nowcast_h0,Model_B_Core,ipi_mom,Dynamika IPI m/m (%),1.14,1.1041,0.0214,51.58,0.0,3.0165,2.8926,3.1458,0.09849,1.1035
+nowcast_h0,Model_B_Core,ipi_yoy,Dynamika IPI r/r (%),1.63,0.4164,0.0315,13.2,8.335e-40,1.5165,1.4256,1.6132,0.02085,1.0211
+nowcast_h0,Model_B_Core,ipi_cv_6m_pct,Zmienność IPI 6m (CV %),1.06,-0.1464,0.0184,-7.98,1.499e-15,0.8638,0.8333,0.8954,-0.02801,0.9724
+nowcast_h0,Model_B_Core,ppi_yoy,Ceny producentów PPI r/r (%),1.01,0.081,0.0118,6.84,7.858e-12,1.0843,1.0595,1.1098,0.01066,1.0107
+nowcast_h0,Model_B_Core,industry_confidence,Koniunktura ICI (saldo pp),1.09,-0.3168,0.0124,-25.46,5.565e-143,0.7285,0.7109,0.7465,-0.01932,0.9809
+nowcast_h0,Model_B_Full,intercept,Wyraz wolny (Intercept),,-0.9859,0.0667,-14.77,2.232e-49,0.3731,0.3274,0.4252,-0.9859,
+nowcast_h0,Model_B_Full,ipi_carryover_pct,"Efekt bazy IPI (t-k vs t-12, %)",1.64,-5.324,0.0501,-106.26,0.0,0.0049,0.0044,0.0054,-0.28538,0.7517
+nowcast_h0,Model_B_Full,ipi_trend_3m_6m_pct,"Trend IPI (3m vs 6m, %)",1.23,0.339,0.0168,20.23,5.244e-91,1.4036,1.3582,1.4505,0.08758,1.0915
+nowcast_h0,Model_B_Full,ipi_mom,Dynamika IPI m/m (%),1.14,1.1041,0.0215,51.4,0.0,3.0165,2.8922,3.1462,0.09849,1.1035
+nowcast_h0,Model_B_Full,ipi_yoy,Dynamika IPI r/r (%),1.63,0.4198,0.0316,13.3,2.258e-40,1.5217,1.4304,1.6188,0.02102,1.0212
+nowcast_h0,Model_B_Full,ipi_cv_6m_pct,Zmienność IPI 6m (CV %),1.08,-0.1506,0.0184,-8.18,2.791e-16,0.8602,0.8297,0.8918,-0.02882,0.9716
+nowcast_h0,Model_B_Full,ppi_yoy,Ceny producentów PPI r/r (%),1.14,0.0823,0.0126,6.52,6.976e-11,1.0858,1.0593,1.113,0.01084,1.0109
+nowcast_h0,Model_B_Full,ppi_mom,Ceny producentów PPI m/m (%),1.12,-0.0132,0.0133,-0.99,0.32,0.9868,0.9614,1.0129,-0.00865,0.9914
+nowcast_h0,Model_B_Full,industry_confidence_change,Zmiana ICI m/m (pp),1.14,0.0132,0.0119,1.12,0.2643,1.0133,0.99,1.0372,0.00118,1.0012
+nowcast_h0,Model_B_Full,production_expectations,Oczekiwania produkcji Q5 (pp),1.31,-0.242,0.0135,-17.93,6.768e-72,0.785,0.7646,0.8061,-0.01012,0.9899
+nowcast_h0,Model_B_Full,order_books,Portfel zamówień Q2 (pp),1.27,-0.1641,0.0135,-12.19,3.487e-34,0.8487,0.8266,0.8714,-0.00591,0.9941
+forecast_h1,Model_A,intercept,Wyraz wolny (Intercept),,-1.0004,0.0636,-15.73,9.474e-56,0.3677,0.3247,0.4166,-1.00035,
+forecast_h1,Model_A,ipi_carryover_pct,"Efekt bazy IPI (t-k vs t-12, %)",1.43,-4.5933,0.0424,-108.29,0.0,0.0101,0.0093,0.011,-0.25033,0.7785
+forecast_h1,Model_A,ipi_trend_3m_6m_pct,"Trend IPI (3m vs 6m, %)",1.24,0.3577,0.0156,22.87,8.757e-116,1.43,1.3868,1.4745,0.09239,1.0968
+forecast_h1,Model_A,ipi_mom,Dynamika IPI m/m (%),1.15,1.0073,0.02,50.35,0.0,2.7381,2.6328,2.8476,0.08988,1.094
+forecast_h1,Model_A,ipi_yoy,Dynamika IPI r/r (%),1.41,0.2461,0.0246,10.0,1.473e-23,1.2791,1.2189,1.3423,0.01233,1.0124
+forecast_h1,Model_A,ipi_cv_6m_pct,Zmienność IPI 6m (CV %),1.04,-0.1879,0.0169,-11.09,1.403e-28,0.8287,0.8016,0.8567,-0.03594,0.9647
+forecast_h1,Model_B_Core,intercept,Wyraz wolny (Intercept),,-0.9915,0.0641,-15.47,5.517e-54,0.371,0.3272,0.4207,-0.99153,
+forecast_h1,Model_B_Core,ipi_carryover_pct,"Efekt bazy IPI (t-k vs t-12, %)",1.44,-4.5287,0.0425,-106.61,0.0,0.0108,0.0099,0.0117,-0.24682,0.7813
+forecast_h1,Model_B_Core,ipi_trend_3m_6m_pct,"Trend IPI (3m vs 6m, %)",1.25,0.3691,0.0157,23.56,1.078e-122,1.4464,1.4026,1.4915,0.09534,1.1
+forecast_h1,Model_B_Core,ipi_mom,Dynamika IPI m/m (%),1.15,0.9946,0.0201,49.51,0.0,2.7036,2.5992,2.8122,0.08875,1.0928
+forecast_h1,Model_B_Core,ipi_yoy,Dynamika IPI r/r (%),1.43,0.3032,0.0248,12.22,2.557e-34,1.3542,1.2899,1.4217,0.01518,1.0153
+forecast_h1,Model_B_Core,ipi_cv_6m_pct,Zmienność IPI 6m (CV %),1.06,-0.2227,0.017,-13.12,2.459e-39,0.8003,0.7741,0.8274,-0.0426,0.9583
+forecast_h1,Model_B_Core,ppi_yoy,Ceny producentów PPI r/r (%),1.01,0.1122,0.0112,9.99,1.75e-23,1.1187,1.0943,1.1436,0.01485,1.015
+forecast_h1,Model_B_Core,industry_confidence,Koniunktura ICI (saldo pp),1.09,-0.3185,0.0117,-27.2,6.471e-163,0.7272,0.7107,0.7441,-0.01944,0.9807
+forecast_h1,Model_B_Full,intercept,Wyraz wolny (Intercept),,-0.9867,0.0641,-15.39,2.05e-53,0.3728,0.3288,0.4227,-0.9867,
+forecast_h1,Model_B_Full,ipi_carryover_pct,"Efekt bazy IPI (t-k vs t-12, %)",1.44,-4.537,0.0426,-106.49,0.0,0.0107,0.0098,0.0116,-0.24727,0.7809
+forecast_h1,Model_B_Full,ipi_trend_3m_6m_pct,"Trend IPI (3m vs 6m, %)",1.25,0.3692,0.0157,23.54,1.598e-122,1.4466,1.4028,1.4918,0.09538,1.1001
+forecast_h1,Model_B_Full,ipi_mom,Dynamika IPI m/m (%),1.15,0.9979,0.0202,49.42,0.0,2.7125,2.6073,2.822,0.08904,1.0931
+forecast_h1,Model_B_Full,ipi_yoy,Dynamika IPI r/r (%),1.44,0.305,0.0249,12.27,1.394e-34,1.3566,1.2921,1.4244,0.01527,1.0154
+forecast_h1,Model_B_Full,ipi_cv_6m_pct,Zmienność IPI 6m (CV %),1.08,-0.2245,0.0171,-13.17,1.359e-39,0.7989,0.7726,0.826,-0.04295,0.958
+forecast_h1,Model_B_Full,ppi_yoy,Ceny producentów PPI r/r (%),1.15,0.111,0.012,9.23,2.616e-20,1.1174,1.0914,1.1441,0.0147,1.0148
+forecast_h1,Model_B_Full,ppi_mom,Ceny producentów PPI m/m (%),1.13,-0.0185,0.0125,-1.48,0.1386,0.9816,0.9579,1.006,-0.0121,0.988
+forecast_h1,Model_B_Full,industry_confidence_change,Zmiana ICI m/m (pp),1.14,0.0108,0.0112,0.97,0.3329,1.0109,0.989,1.0332,0.00096,1.001
+forecast_h1,Model_B_Full,production_expectations,Oczekiwania produkcji Q5 (pp),1.31,-0.2791,0.0127,-21.9,2.4e-106,0.7565,0.7378,0.7756,-0.01168,0.9884
+forecast_h1,Model_B_Full,order_books,Portfel zamówień Q2 (pp),1.27,-0.131,0.0126,-10.38,3.096e-25,0.8772,0.8558,0.8992,-0.00472,0.9953

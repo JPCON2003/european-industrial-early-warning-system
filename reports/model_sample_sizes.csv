@@ -1,0 +1,20 @@
+﻿stage_or_variant,horizon,period,countries,sectors,active_pairs,observations,pct_of_theoretical,description
+0_theoretical_panel_2010_2026,baseline,2010-01..2026-10,27,24,648,130896,100.0,Teoretyczny panel 27 państw x 24 działy NACE x 202 mies.
+1_raw_ipi_ca_i21,baseline,2010-01..2026-10,20,24,437,86739,66.27,"Surowe obserwacje IPI (sts_inpr_m, CA, I21)"
+2_target_y_constructible,baseline,2010-01..2026-10,20,24,436,86650,66.2,Obserwacje ze skonstruowaną zmienną Y (wymagane IPI_t i IPI_{t-12})
+3_model_a_nowcast,nowcast_h0,2010-01..2026-10,20,24,436,86575,66.14,"Model A (wyłącznie IPI, pełny zestaw opóźnień i zmienności, h=0)"
+4_model_b_core_sectoral_bcs_nowcast,nowcast_h0,2010-01..2026-10,19,24,399,77287,59.04,"Model B podstawowy (Model A + ppi_yoy + podsektorowe ICI DG ECFIN, h=0)"
+5_model_b_full_sectoral_bcs_nowcast_COMMON,nowcast_h0,2010-01..2026-10,19,24,399,77240,59.01,Model B pełny (BCS podsektorowy DG ECFIN) = wspólny zbiór porównawczy h=0
+6_model_b_full_country_bcs_nowcast,nowcast_h0,2010-01..2026-10,19,24,405,79812,60.97,"Model B pełny z krajowym BCS (Eurostat ei_bsin_m_r2 jako zmienna makroekonomiczna, h=0)"
+7_model_a_forecast_strict,forecast_h1,2010-01..2026-10,20,24,436,86557,66.13,"Model A w trybie Forecasting (h=1, opóźnienie IPI od t-2)"
+8_model_b_full_sectoral_forecast_strict,forecast_h1,2010-01..2026-10,19,24,399,77236,59.01,"Model B pełny w trybie Forecasting (h=1, IPI/PPI t-2, BCS t-1)"
+9_extended_2005_2026_model_b_full_sectoral,nowcast_h0,2005-01..2026-10,19,24,399,99128,58.39,"Rozszerzony zakres od 2005 r. (obejmuje kryzys 2008-2009), Model B pełny (BCS podsektorowy)"
+9b_extended_2005_2026_model_b_full_country,nowcast_h0,2005-01..2026-10,19,24,421,103582,61.01,"Rozszerzony zakres od 2005 r., Model B pełny (BCS krajowy ei_bsin_m_r2)"
+variant_1_unbalanced_all_available,nowcast_h0,2010-01..2026-10,19,24,399,77240,59.01,Wariant 1: niezbilansowany panel obejmujący wszystkie dostępne kombinacje
+variant_2_high_completeness_sectors_ge80,nowcast_h0,2010-01..2026-10,19,22,381,74154,56.65,Wariant 2: działy o kompletności IPI >=80% wśród 20 raportujących państw (22/24 działów)
+variant_3_quality_filtered_series_ge80,nowcast_h0,2010-01..2026-10,18,24,370,74368,56.81,Wariant 3: pary kraj-sektor spełniające próg >=80% kompletności we wspólnym zbiorze
+variant_3b_quality_filtered_series_ge90,nowcast_h0,2010-01..2026-10,18,24,365,73518,56.17,Wariant 3b: pary kraj-sektor o kompletności >=90% we wspólnym zbiorze
+split_train_2010_2022_common_nowcast,nowcast_h0,2010-01..2022-12,19,24,399,59996,77.67,Zbiór treningowy 2010-2022 (% wspólnego zbioru)
+split_val_2023_2024_common_nowcast,nowcast_h0,2023-01..2024-12,19,24,399,9053,11.72,Zbiór walidacyjny 2023-2024 (% wspólnego zbioru)
+split_test_2025_2026_common_nowcast,nowcast_h0,2025-01..2026-10,19,24,399,8191,10.6,Zbiór testowy od 2025 r. (% wspólnego zbioru)
+split_train_2005_2022_common_nowcast,nowcast_h0,2005-01..2022-12,19,24,399,81884,82.6,Rozszerzony zbiór treningowy 2005-2022 (% wspólnego zbioru od 2005 r.)
