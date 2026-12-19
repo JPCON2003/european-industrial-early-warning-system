@@ -1,25 +1,25 @@
 ﻿rank,sector,sector_name_pl,sector_name_en,ipi_completeness_pct,ipi_active_countries,ipi_completeness_among_20_reporting_pct,ipi_mean_months_active,ipi_countries_at_latest_month,ipi_confidential_obs,ppi_completeness_pct,ppi_active_countries,ici_sectoral_completeness_pct,ici_sectoral_active_countries,prod_exp_completeness_pct,order_books_completeness_pct,model_a_usable_obs,model_a_active_countries,model_a_completeness_pct,model_b_sectoral_usable_obs,model_b_sectoral_active_countries,common_sample_completeness_pct,common_sample_active_countries,model_b_country_bcs_usable_obs,model_b_country_bcs_active_countries,usable_in_model_a,usable_in_model_b
-1,C16,Przemysł drzewny,Manufacture of wood and products of wood and cork,74.04,20,99.95,201.9,18,0,77.43,21,96.55,27,96.55,96.55,4038,20,74.04,3712,19,68.06,19,3834,19,True,True
-2,C23,Produkcja wyrobów z pozostałych surowców niemetalicznych,Manufacture of other non-metallic mineral products,74.04,20,99.95,201.9,18,0,77.32,21,97.56,27,97.56,97.56,4038,20,74.04,3700,19,67.84,19,3822,19,True,True
-3,C31,Produkcja mebli,Manufacture of furniture,70.31,19,94.93,201.8,16,202,77.43,21,93.85,26,93.85,93.85,3835,19,70.32,3631,18,66.57,18,3631,18,True,True
-4,C25,Produkcja metalowych wyrobów gotowych,Manufacture of fabricated metal products,70.3,19,94.9,201.8,16,202,77.45,21,97.56,27,97.56,97.56,3826,19,70.15,3622,18,66.41,18,3622,18,True,True
-5,C28,Produkcja maszyn i urządzeń,Manufacture of machinery and equipment n.e.c.,70.3,19,94.9,201.8,16,203,74.86,21,97.56,27,97.56,97.56,3826,19,70.15,3622,18,66.41,18,3622,18,True,True
-6,C24,Produkcja metali,Manufacture of basic metals,69.93,19,94.41,200.7,17,224,77.38,21,90.31,26,90.31,90.31,3801,19,69.69,3590,18,65.82,18,3623,18,True,True
-7,C10,Produkcja artykułów spożywczych,Manufacture of food products,70.33,19,94.95,201.9,17,201,77.45,21,97.48,27,97.48,97.48,3836,19,70.33,3505,18,64.26,18,3632,18,True,True
-8,C17,Produkcja papieru i wyrobów z papieru,Manufacture of paper and paper products,70.33,19,94.95,201.9,17,202,73.77,20,96.61,27,96.61,96.61,3836,19,70.33,3430,17,62.89,17,3430,17,True,True
-9,C32,Pozostała produkcja wyrobów,Other manufacturing,70.33,19,94.95,201.9,17,202,71.14,20,95.35,27,95.4,95.35,3836,19,70.33,3430,17,62.89,17,3430,17,True,True
-10,C29,"Produkcja pojazdów samochodowych, przyczep i naczep","Manufacture of motor vehicles, trailers and semi-trailers",66.63,18,89.95,201.9,16,404,77.45,21,90.48,26,92.05,92.06,3634,18,66.63,3430,17,62.89,17,3430,17,True,True
-11,C27,Produkcja urządzeń elektrycznych,Manufacture of electrical equipment,70.33,19,94.95,201.9,17,202,76.08,21,96.93,27,96.93,97.35,3836,19,70.33,3423,18,62.76,18,3545,18,True,True
-12,C13,Produkcja wyrobów tekstylnych,Manufacture of textiles,66.65,18,89.98,201.9,17,403,77.3,21,96.39,27,96.39,97.5,3635,18,66.65,3415,17,62.61,17,3415,17,True,True
-13,C18,Poligrafia i reprodukcja zapisanych nośników,Printing and reproduction of recorded media,70.28,19,94.88,201.7,17,205,73.77,21,97.23,27,97.23,97.23,3833,19,70.28,3403,18,62.39,18,3403,18,True,True
-14,C14,Produkcja odzieży,Manufacture of wearing apparel,66.56,18,89.85,201.7,16,405,75.1,21,93.83,26,93.83,93.83,3606,18,66.12,3391,17,62.17,17,3391,17,True,True
-15,C26,"Produkcja komputerów, wyrobów elektronicznych i optycznych","Manufacture of computer, electronic and optical products",65.95,18,89.03,199.8,15,437,74.73,21,90.15,25,90.15,90.15,3562,18,65.31,3380,17,61.97,17,3380,17,True,True
-16,C22,Produkcja wyrobów z gumy i tworzyw sztucznych,Manufacture of rubber and plastic products,70.33,19,94.95,201.9,17,202,73.77,20,97.56,27,97.56,97.56,3836,19,70.33,3308,17,60.65,17,3430,17,True,True
-17,C11,Produkcja napojów,Manufacture of beverages,67.38,19,90.97,193.4,16,363,77.43,21,94.95,27,94.95,94.95,3666,19,67.22,3259,17,59.75,17,3462,18,True,True
-18,C20,Produkcja chemikaliów i wyrobów chemicznych,Manufacture of chemicals and chemical products,63.4,18,85.59,192.1,16,508,77.45,21,97.56,27,97.56,97.56,3458,18,63.4,3254,17,59.66,17,3254,17,True,True
-19,C21,Produkcja wyrobów farmaceutycznych,Manufacture of basic pharmaceutical products,60.58,18,81.78,183.6,15,734,70.1,20,80.1,24,80.1,80.1,3304,18,60.58,3127,16,57.33,16,3172,16,True,True
-20,C15,Produkcja skór i wyrobów skórzanych,Manufacture of leather and related products,62.01,17,83.71,198.9,14,453,71.37,20,84.0,26,84.04,85.29,3369,17,61.77,2965,16,54.36,16,3130,16,True,True
-21,C30,Produkcja pozostałego sprzętu transportowego,Manufacture of other transport equipment,63.97,18,86.36,193.8,16,549,70.13,20,81.97,25,82.01,82.01,3471,18,63.64,2882,16,52.84,16,3078,16,True,True
-22,C33,"Naprawa, konserwacja i instalowanie maszyn i urządzeń",Repair and installation of machinery and equipment,70.28,19,94.88,201.7,17,205,59.5,17,82.87,26,82.87,85.46,3833,19,70.28,2675,16,49.05,16,2987,16,True,True
-23,C19,Produkcja koksu i produktów rafinacji ropy,Manufacture of coke and refined petroleum products,49.12,15,66.31,178.6,10,1157,54.7,15,56.56,17,56.56,56.56,2638,14,48.37,2005,11,36.76,11,2434,13,True,True
-24,C12,Produkcja wyrobów tytoniowych,Manufacture of tobacco products,37.62,11,50.79,186.5,9,1380,47.22,16,39.68,12,39.68,39.68,2022,11,37.07,1081,7,19.82,7,1655,10,True,True
+1,C16,Przemysł drzewny,Manufacture of wood and products of wood and cork,74.07,20,100.0,202.0,20,0,77.47,21,96.55,27,96.55,96.55,4040,20,74.07,3714,19,68.1,19,3836,19,True,True
+2,C23,Produkcja wyrobów z pozostałych surowców niemetalicznych,Manufacture of other non-metallic mineral products,74.07,20,100.0,202.0,20,0,77.36,21,97.56,27,97.56,97.56,4040,20,74.07,3702,19,67.88,19,3824,19,True,True
+3,C31,Produkcja mebli,Manufacture of furniture,70.35,19,94.98,201.9,18,202,77.47,21,93.85,26,93.85,93.85,3837,19,70.35,3633,18,66.61,18,3633,18,True,True
+4,C25,Produkcja metalowych wyrobów gotowych,Manufacture of fabricated metal products,70.33,19,94.95,201.9,18,202,77.49,21,97.56,27,97.56,97.56,3828,19,70.19,3624,18,66.45,18,3624,18,True,True
+5,C28,Produkcja maszyn i urządzeń,Manufacture of machinery and equipment n.e.c.,70.33,19,94.95,201.9,18,203,74.88,21,97.56,27,97.56,97.56,3828,19,70.19,3624,18,66.45,18,3624,18,True,True
+6,C24,Produkcja metali,Manufacture of basic metals,69.97,19,94.46,200.8,19,224,77.4,21,90.31,26,90.31,90.31,3803,19,69.73,3592,18,65.86,18,3625,18,True,True
+7,C10,Produkcja artykułów spożywczych,Manufacture of food products,70.35,19,94.98,201.9,18,202,77.49,21,97.48,27,97.48,97.48,3837,19,70.35,3506,18,64.28,18,3633,18,True,True
+8,C17,Produkcja papieru i wyrobów z papieru,Manufacture of paper and paper products,70.37,19,95.0,202.0,19,202,73.78,20,96.61,27,96.61,96.61,3838,19,70.37,3432,17,62.93,17,3432,17,True,True
+9,C32,Pozostała produkcja wyrobów,Other manufacturing,70.37,19,95.0,202.0,19,202,71.17,20,95.35,27,95.4,95.35,3838,19,70.37,3432,17,62.93,17,3432,17,True,True
+10,C29,"Produkcja pojazdów samochodowych, przyczep i naczep","Manufacture of motor vehicles, trailers and semi-trailers",66.67,18,90.0,202.0,18,404,77.49,21,90.48,26,92.05,92.06,3636,18,66.67,3432,17,62.93,17,3432,17,True,True
+11,C27,Produkcja urządzeń elektrycznych,Manufacture of electrical equipment,70.37,19,95.0,202.0,19,202,76.1,21,96.93,27,96.93,97.35,3838,19,70.37,3425,18,62.8,18,3547,18,True,True
+12,C13,Produkcja wyrobów tekstylnych,Manufacture of textiles,66.67,18,90.0,202.0,18,404,77.32,21,96.39,27,96.39,97.5,3636,18,66.67,3416,17,62.63,17,3416,17,True,True
+13,C18,Poligrafia i reprodukcja zapisanych nośników,Printing and reproduction of recorded media,70.35,19,94.98,201.9,18,203,73.82,21,97.23,27,97.23,97.23,3837,19,70.35,3407,18,62.47,18,3407,18,True,True
+14,C14,Produkcja odzieży,Manufacture of wearing apparel,66.57,18,89.88,201.7,17,406,75.13,21,93.83,26,93.83,93.83,3607,18,66.13,3392,17,62.19,17,3392,17,True,True
+15,C26,"Produkcja komputerów, wyrobów elektronicznych i optycznych","Manufacture of computer, electronic and optical products",65.99,18,89.08,199.9,17,437,74.77,21,90.15,25,90.15,90.15,3564,18,65.35,3382,17,62.01,17,3382,17,True,True
+16,C22,Produkcja wyrobów z gumy i tworzyw sztucznych,Manufacture of rubber and plastic products,70.37,19,95.0,202.0,19,202,73.78,20,97.56,27,97.56,97.56,3838,19,70.37,3310,17,60.69,17,3432,17,True,True
+17,C11,Produkcja napojów,Manufacture of beverages,67.4,19,90.99,193.5,17,364,77.45,21,94.95,27,94.95,94.95,3667,19,67.24,3260,17,59.77,17,3463,18,True,True
+18,C20,Produkcja chemikaliów i wyrobów chemicznych,Manufacture of chemicals and chemical products,63.42,18,85.62,192.2,17,509,77.49,21,97.56,27,97.56,97.56,3459,18,63.42,3255,17,59.68,17,3255,17,True,True
+19,C21,Produkcja wyrobów farmaceutycznych,Manufacture of basic pharmaceutical products,60.6,18,81.81,183.6,16,735,70.13,20,80.1,24,80.1,80.1,3305,18,60.6,3128,16,57.35,16,3173,16,True,True
+20,C15,Produkcja skór i wyrobów skórzanych,Manufacture of leather and related products,62.03,17,83.74,199.0,15,454,71.41,20,84.0,26,84.04,85.29,3370,17,61.79,2966,16,54.38,16,3131,16,True,True
+21,C30,Produkcja pozostałego sprzętu transportowego,Manufacture of other transport equipment,64.01,18,86.41,193.9,18,549,70.15,20,81.97,25,82.01,82.01,3473,18,63.68,2884,16,52.88,16,3080,16,True,True
+22,C33,"Naprawa, konserwacja i instalowanie maszyn i urządzeń",Repair and installation of machinery and equipment,70.35,19,94.98,201.9,18,203,59.52,17,82.87,26,82.87,85.46,3837,19,70.35,2679,16,49.12,16,2991,16,True,True
+23,C19,Produkcja koksu i produktów rafinacji ropy,Manufacture of coke and refined petroleum products,49.16,15,66.36,178.7,12,1157,54.72,15,56.56,17,56.56,56.56,2640,14,48.4,2006,11,36.78,11,2436,13,True,True
+24,C12,Produkcja wyrobów tytoniowych,Manufacture of tobacco products,37.64,11,50.82,186.6,10,1381,47.24,16,39.68,12,39.68,39.68,2023,11,37.09,1081,7,19.82,7,1655,10,True,True
