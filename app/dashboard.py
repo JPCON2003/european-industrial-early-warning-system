@@ -36,13 +36,8 @@ def main() -> None:
     live, hist, comp, coef, summary = load_artifacts()
     lv = summary["live_latest"]
     target_ym = lv["target_month"]
-    gen_date = lv["generated_date"]
 
     st.title("European Industrial Early Warning System")
-    st.caption(
-        f"Monitorowanie ryzyka spadku produkcji przemysłowej (r/r) w 18 państwach UE i 24 działach NACE Rev. 2 "
-        f"| Prognoza bieżąca: {target_ym} (aktualizacja: {gen_date}) | Źródła: Eurostat & KE DG ECFIN (CC BY 4.0)"
-    )
 
     tab1, tab2, tab3 = st.tabs([
         f"Alerty bieżące ({target_ym})",
@@ -125,7 +120,7 @@ def main() -> None:
         chart_df = sub_h.set_index("date")[["prob_model_b_pct", "prob_model_a_pct"]].rename(
             columns={"prob_model_b_pct": "Ryzyko Model B (%)", "prob_model_a_pct": "Ryzyko Model A (%)"}
         )
-        st.line_chart(chart_df, height=320, color=["#9e2a2b", "#6b7280"])
+        st.line_chart(chart_df, height=320, color=["#1e3a8a", "#6b7280"])
 
         with st.expander("Ostatnie 24 miesiące danych historycznych"):
             st.dataframe(sub_h.tail(24), hide_index=True)

@@ -152,21 +152,16 @@ def build_html() -> None:
     margin: 0 auto;
     display: flex;
     justify-content: space-between;
-    align-items: flex-end;
+    align-items: center;
     gap: 16px;
     flex-wrap: wrap;
   }}
   header h1 {{
-    margin: 0 0 4px 0;
+    margin: 0;
     font-size: 21px;
     font-weight: 700;
     letter-spacing: -0.3px;
     color: var(--text);
-  }}
-  header p {{
-    margin: 0;
-    color: var(--text-secondary);
-    font-size: 13px;
   }}
   .meta-tag {{
     display: inline-block;
@@ -255,15 +250,10 @@ def build_html() -> None:
     margin-bottom: 20px;
   }}
   .card h2 {{
-    margin: 0 0 6px 0;
+    margin: 0 0 14px 0;
     font-size: 15.5px;
     font-weight: 700;
     color: var(--text);
-  }}
-  .card .hint {{
-    margin: 0 0 14px 0;
-    color: var(--muted);
-    font-size: 12.5px;
   }}
   .legend-row {{
     display: flex;
@@ -361,8 +351,7 @@ def build_html() -> None:
   .pill-hi {{ background: #fee2e2; color: #9e2a2b; border: 1px solid #fecaca; }}
   .pill-md {{ background: #fef3c7; color: #854d0e; border: 1px solid #fde68a; }}
   .pill-lo {{ background: #dcfce7; color: #166534; border: 1px solid #bbf7d0; }}
-  .chart-title {{ font-size: 13.5px; font-weight: 700; color: var(--text); margin: 16px 0 6px; }}
-  .chart-sub {{ font-size: 12px; color: var(--muted); margin: 0 0 8px; }}
+  .chart-title {{ font-size: 13.5px; font-weight: 700; color: var(--text); margin: 18px 0 10px; }}
   .controls {{
     display: flex;
     gap: 16px;
@@ -407,10 +396,7 @@ def build_html() -> None:
 <body>
 <header>
   <div class="header-inner">
-    <div>
-      <h1>European Industrial Early Warning System</h1>
-      <p>Monitorowanie ryzyka spadku produkcji przemysłowej (r/r) w 18 państwach UE i 24 działach NACE Rev. 2 | Źródła: Eurostat &amp; KE DG ECFIN (CC BY 4.0)</p>
-    </div>
+    <h1>European Industrial Early Warning System</h1>
     <div class="meta-tag">Prognoza bieżąca: {target_ym} | Aktualizacja: {generated_date}</div>
   </div>
 </header>
@@ -428,7 +414,6 @@ def build_html() -> None:
     <div class="kpis" id="kpi-live"></div>
     <div class="card">
       <h2>Macierz ryzyka spadku produkcji: 18 państw UE x 24 działy NACE ({target_ym})</h2>
-      <p class="hint">Kliknięcie komórki otwiera szczegółową historię 2020-{target_ym[:4]} dla wybranej pary. Znak „-” oznacza brak publikacji lub dane poufne w Eurostacie.</p>
       <div class="legend-row">
         <span><span class="swatch" style="background:#3d8b5b;border-color:#3d8b5b"></span>&lt; 20% (bardzo niskie)</span>
         <span><span class="swatch" style="background:#b7dfc5;border-color:#94cfa9"></span>20-35% (niskie)</span>
@@ -451,7 +436,6 @@ def build_html() -> None:
     </div>
     <div class="card">
       <h2>Poziom produkcji przemysłowej w głównych gospodarkach UE (przetwórstwo ogółem C, 2021 = 100)</h2>
-      <p class="hint">Oficjalny wyrównany sezonowo indeks IPI Eurostatu (sekcja C, rok bazowy 2021 = 100). Wykres poglądowy obrazuje różnice w kondycji przemysłu głównych gospodarek od 2015 r.</p>
       <div class="chart-box" id="svg-eu-mfg"></div>
     </div>
   </section>
@@ -465,10 +449,8 @@ def build_html() -> None:
       </div>
       <div class="kpis" id="kpi-drill"></div>
       <div class="chart-title">Poziom produkcji przemysłowej: indeks IPI (2021 = 100, wyrównany sezonowo)</div>
-      <p class="chart-sub">Rzeczywisty poziom produkcji w wybranym dziale od 2020 r. Przerywana linia oznacza poziom bazowy z 2021 r. (100), a delikatne tło miesiące spadku r/r.</p>
       <div class="chart-box" id="svg-ipi-level"></div>
       <div class="chart-title">Prawdopodobieństwo spadku produkcji r/r wg modeli (0-100%)</div>
-      <p class="chart-sub">Strefy ryzyka w tle: zielona (&lt;35%), żółta (35-65%), czerwona (&ge;65%). Punkt końcowy to bieżąca prognoza na {target_ym}.</p>
       <div class="chart-box" id="svg-timeline"></div>
     </div>
     <div class="card">
@@ -481,13 +463,11 @@ def build_html() -> None:
     <div class="kpis" id="kpi-models"></div>
     <div class="card">
       <h2>Porównanie modeli na zbiorze testowym (od 2025 r., skalibrowane)</h2>
-      <p class="hint">Wszystkie modele oceniono na identycznej próbie testowej dla każdego horyzontu (Nowcasting h=0 oraz Forecasting h=1).</p>
       <div style="overflow-x:auto"><table class="data" id="tbl-test-comp"></table></div>
     </div>
     <div class="grid-2">
       <div class="card">
         <h2>Współczynniki, VIF i ilorazy szans (Model B pełny, h=0)</h2>
-        <p class="hint">Wszystkie zmienne ciągłe spełniają warunek VIF &lt; 2. OR &lt; 1 obniża ryzyko spadku, OR &gt; 1 je podnosi.</p>
         <div style="overflow-x:auto"><table class="data" id="tbl-coefs"></table></div>
       </div>
       <div class="card">
@@ -791,16 +771,16 @@ function renderDrilldown() {{
   const polyA = pts.map((p, i) => `${{xPos(i).toFixed(1)}},${{yPos(p[2]).toFixed(1)}}`).join(' ');
   const polyB = pts.map((p, i) => `${{xPos(i).toFixed(1)}},${{yPos(p[1]).toFixed(1)}}`).join(' ');
   svg += `<polyline fill="none" stroke="#6b7280" stroke-width="1.5" stroke-dasharray="4,3" points="${{polyA}}"/>`;
-  svg += `<polyline fill="none" stroke="#9e2a2b" stroke-width="2.4" points="${{polyB}}"/>`;
+  svg += `<polyline fill="none" stroke="#1e3a8a" stroke-width="2.4" points="${{polyB}}"/>`;
   const lastI = pts.length - 1;
   const endStyle = riskStyle(pts[lastI][1]);
-  svg += `<circle cx="${{xPos(lastI)}}" cy="${{yPos(pts[lastI][1])}}" r="5.5" fill="${{endStyle.bg}}" stroke="#111827" stroke-width="1.6"/>`;
+  svg += `<circle cx="${{xPos(lastI)}}" cy="${{yPos(pts[lastI][1])}}" r="5.5" fill="${{endStyle.bg}}" stroke="#1e3a8a" stroke-width="1.8"/>`;
   pts.forEach((p, i) => {{
     if (p[0].endsWith('-01') || i === lastI) {{
       svg += `<text x="${{xPos(i)}}" y="${{H-11}}" fill="#6b7280" font-size="10" text-anchor="middle">${{p[0]}}</text>`;
     }}
   }});
-  svg += `<text x="${{padL+8}}" y="17" fill="#9e2a2b" font-size="11" font-weight="700">- Model B (IPI+PPI+BCS)</text>`;
+  svg += `<text x="${{padL+8}}" y="17" fill="#1e3a8a" font-size="11" font-weight="700">- Model B (IPI+PPI+BCS)</text>`;
   svg += `<text x="${{padL+185}}" y="17" fill="#6b7280" font-size="11">-- Model A (IPI)</text>`;
   svg += `<text x="${{padL+305}}" y="17" fill="#9e2a2b" font-size="11">Słupki u dołu: rzeczywisty spadek Y=1</text>`;
   svg += `<text x="${{padL+535}}" y="17" fill="#111827" font-size="11" font-weight="600">Punkt końcowy: prognoza ${{rec.date}}</text>`;
