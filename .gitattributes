@@ -1,3 +1,4 @@
-reports/dashboard.html linguist-generated=true
+*.html linguist-detectable=false
+reports/** linguist-generated=true
 docs/index.html linguist-generated=true
 sql/*.sql linguist-detectable=true
