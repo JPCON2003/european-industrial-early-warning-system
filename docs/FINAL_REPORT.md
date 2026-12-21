@@ -1,6 +1,7 @@
 # Raport końcowy: European Industrial Early Warning System
 
 **Temat projektu:** System wczesnego ostrzegania przed spadkiem produkcji przemysłowej w państwach Unii Europejskiej z wykorzystaniem regresji logistycznej  
+**Przedmiot:** Podstawy programowania w metodach ilościowych  
 **Kierunek:** Metody Ilościowe w Ekonomii i Systemy Informacyjne (MIESI), Szkoła Główna Handlowa w Warszawie  
 **Stan danych:** 2026-12-16 (IPI do `2026-10`, PPI i BCS do `2026-11`)  
 **Dashboard:** [`reports/dashboard.html`](../reports/dashboard.html) (oraz [`docs/index.html`](index.html)) | **Aplikacja Streamlit:** [`app/dashboard.py`](../app/dashboard.py)

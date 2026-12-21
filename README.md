@@ -2,7 +2,7 @@
 
 System wczesnego ostrzegania przed spadkiem produkcji przemysłowej (rok do roku) w państwach Unii Europejskiej, zbudowany w oparciu o regresję logistyczną oraz oficjalne, otwarte dane **Eurostatu** (SDMX 2.1 API) i **Komisji Europejskiej (DG ECFIN)**.
 
-Projekt zrealizowany na kierunku **Metody Ilościowe w Ekonomii i Systemy Informacyjne (MIESI)** w **Szkole Głównej Handlowej w Warszawie**. Całość korzysta wyłącznie z bezpłatnych, publicznych źródeł danych oraz odtwarzalnego pipeline'u w Pythonie, R, SQL i GitHub Actions.
+Projekt zrealizowany na przedmiot **Podstawy programowania w metodach ilościowych** na kierunku **Metody Ilościowe w Ekonomii i Systemy Informacyjne (MIESI)** w **Szkole Głównej Handlowej w Warszawie**. Całość korzysta wyłącznie z bezpłatnych, publicznych źródeł danych oraz odtwarzalnego pipeline'u w Pythonie, R, SQL i GitHub Actions.
 
 ---
 

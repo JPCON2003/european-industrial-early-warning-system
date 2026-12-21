@@ -479,7 +479,7 @@ def build_html() -> None:
 </main>
 
 <footer>
-  European Industrial Early Warning System | Projekt MIESI SGH w Warszawie | Źródła: Eurostat (sts_inpr_m, sts_inpp_m, ei_bsin_m_r2) oraz KE DG ECFIN (BCS), licencja CC BY 4.0.
+  European Industrial Early Warning System | Przedmiot: Podstawy programowania w metodach ilościowych (MIESI, SGH w Warszawie) | Źródła: Eurostat (sts_inpr_m, sts_inpp_m, ei_bsin_m_r2) oraz KE DG ECFIN (BCS), licencja CC BY 4.0.
 </footer>
 
 <script>
