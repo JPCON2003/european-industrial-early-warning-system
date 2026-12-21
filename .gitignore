@@ -2,6 +2,9 @@
 data/raw/
 data/processed/
 
+# Local university submission bundle (contains student ID)
+submission/
+
 # Python artifacts
 __pycache__/
 *.py[cod]
